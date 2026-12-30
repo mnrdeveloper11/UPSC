@@ -1230,4 +1230,21 @@ function boot(){document.body.append(AG,pill);var co=document.querySelector(".co
  var t=null;new MutationObserver(function(){clearTimeout(t);t=setTimeout(all,120)}).observe(document.body,{childList:true,subtree:true});
  if(qlist().length)setTimeout(processQueue,4000)}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else setTimeout(boot,0);
-})();</script></body></html>
+})();</script><!--yt-videos--><style>
+.bm-ui.yt-card{display:block;margin:0 0 18px;max-width:270px}.yt-card .yt-p{display:block!important;position:relative;width:270px!important;max-width:100%!important;min-width:0;height:480px!important;min-height:0;border:0;border-radius:14px;overflow:hidden;background:#111 center/cover no-repeat;cursor:pointer;padding:0}
+.yt-card iframe{display:block;width:270px;max-width:100%;height:480px;border:0;border-radius:14px}.yt-card .yt-p i{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:12px;background:#f00}
+.yt-card .yt-p i:after{content:"";position:absolute;left:27px;top:14px;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent}
+.yt-card .yt-p b{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 12px;color:#fff!important;font-size:15px;line-height:1.3;text-align:left;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.yt-card a.yt-s,.yt-top{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;padding:0 16px;border-radius:10px;background:#c00;color:#fff!important;font-weight:700;text-decoration:none}.yt-top{margin:12px 0 0}
+small.yt-b{color:#c00!important;font-weight:700}@media print{.yt-card,.yt-top{display:none}}
+</style><script>(function(){
+/* question id : [YouTube video id, title]. Add a new line here for every new video. */
+var V={"gs-2-1-1-1": ["T1r7SoS9rOU", "Section 66A story"], "gs-2-1-1-2": ["XLTEkKuFWjo", "Hate speech and films"], "gs-2-1-1-3": ["D3M-3eC7KhE", "Diwali crackers and Article 21"]},CH="https://www.youtube.com/@RamyVerse1166?sub_confirmation=1";
+function card(v){var c=document.createElement("div");c.className="bm-ui yt-card";var p=document.createElement("div");p.tabIndex=0;p.setAttribute("role","button");p.className="yt-p";p.setAttribute("aria-label","Play video: "+v[1]);p.style.backgroundImage="url(https://i.ytimg.com/vi/"+v[0]+"/hqdefault.jpg)";p.innerHTML="<i></i><b></b>";p.lastChild.textContent=v[1];
+p.onclick=function(e){e.stopPropagation();var f=document.createElement("iframe");f.src="https://www.youtube.com/embed/"+v[0]+"?autoplay=1&playsinline=1&rel=0";f.title=v[1];f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";p.replaceWith(f)};p.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();p.onclick(e)}};
+var a=document.createElement("a");a.className="yt-s";a.href=CH;a.target="_blank";a.rel="noopener";a.textContent="Subscribe on YouTube";c.append(p,a);return c}
+function run(){Object.keys(V).forEach(function(k){var li=document.getElementById(k);if(!li)return;var b=li.querySelector(".answer-toggle");if(b&&!b.querySelector(".yt-b")){var s=document.createElement("small");s.className="yt-b";s.textContent="\u25B6 Video";var r=b.querySelector("small");r?b.insertBefore(s,r):b.append(s)}
+var d=li.querySelector("div.answer"),q=d&&d.querySelector(".qm");if(q&&!d.querySelector(".yt-card"))q.before(card(V[k]))})}
+function boot(){var t=document.querySelector(".tools");if(t){var a=document.createElement("a");a.className="yt-top";a.href=CH;a.target="_blank";a.rel="noopener";a.textContent="\u25B6 UPSC story videos on YouTube";t.append(a)}run();var h;new MutationObserver(function(){clearTimeout(h);h=setTimeout(run,150)}).observe(document.body,{childList:true,subtree:true})}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
+})();</script><!--/yt-videos--></body></html>
